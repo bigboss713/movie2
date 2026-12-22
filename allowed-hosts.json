@@ -1,0 +1,8 @@
+{
+  "_comment": "Controls who may use this API. Only the sites in allowedHosts can call it: the data endpoints (home, trending, search, info, sources) and the media endpoints (stream, download, imgproxy) all check the request's Origin/Referer against this list, and stream/download also accept the signed links that /api/sources hands out. allowFully: true = anyone may use it. allowInsideSiteOnly: true = only the owner's dashboard. allowedHosts = specific external sites that may use the API (bare host; subdomains included). The file is read at startup, so restart/redeploy after editing.",
+  "allowFully": false,
+  "allowInsideSiteOnly": false,
+  "allowedHosts": [
+    "cinexora.name.ng"
+  ]
+}
